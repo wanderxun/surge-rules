@@ -40,6 +40,10 @@ AND,((SRC-IP,192.168.100.128), (DOMAIN-KEYWORD,sony)),REJECT
 AND,((SRC-IP,192.168.100.128), (DOMAIN-KEYWORD,playstation)),REJECT
 AND,((SRC-IP,192.168.100.128), (DOMAIN-SUFFIX,sony)),REJECT
 
+# === KeyShot / Luxion 激活检测与云库拦截（全局生效） ===
+DOMAIN-SUFFIX,keyshot.com,REJECT
+DOMAIN-SUFFIX,luxion.com,REJECT
+
 # === 6. 远程规则集（已将 // 修正为标准的 # 注释） ===
 RULE-SET,https://raw.githubusercontent.com/wanderxun/surge-rules/refs/heads/main/current/E-Amazon.list,DIRECT,no-resolve # E-Amazon
 RULE-SET,https://raw.githubusercontent.com/wanderxun/surge-rules/refs/heads/main/current/custom-direct.list,DIRECT,no-resolve # direct
