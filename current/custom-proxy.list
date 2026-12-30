@@ -19,3 +19,7 @@ DOMAIN-SUFFIX,download.pytorch.org
 DOMAIN-SUFFIX,pytorch.org
 DOMAIN-SUFFIX,pypi.org
 DOMAIN-SUFFIX,pythonhosted.org
+DOMAIN-SUFFIX,substack.com
+DOMAIN-SUFFIX,substackcdn.com
+DOMAIN-SUFFIX,substack-custom-domains.com
+DOMAIN,substack-post-media.s3.amazonaws.com
